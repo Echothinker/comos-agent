@@ -25,8 +25,10 @@ manual review of CI permissions and packaging metadata.
 - **Assessment:** comos-agent has **zero runtime dependencies**; these
   advisories concern the local build tool, not shipped code. Not a product
   vulnerability.
-- **Action:** CI uses `pip-audit --disable-pip` so the runner's own pip is
-  excluded and only declared project dependencies are audited. Resolved.
+- **Action:** added `requirements.txt` (zero runtime deps) and changed CI to
+  `pip-audit -r requirements.txt --no-deps --disable-pip`, scoping the audit to
+  declared project dependencies only and excluding the runner's own pip.
+  Verified locally: `No known vulnerabilities found`. Resolved.
 
 ### F-2 (Low) — Agent executes planner-supplied tool calls
 - **Observation:** `Agent.step()` invokes whichever tool the planner names.

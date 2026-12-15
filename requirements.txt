@@ -1,0 +1,2 @@
+# comos-agent has zero runtime dependencies (standard library only).
+# This file exists so CI can run `pip-audit -r requirements.txt --no-deps`.

@@ -33,5 +33,6 @@ jobs:
         run: bandit -r src -ll
 
       - name: Dependency vulnerability audit (pip-audit)
-        # Audit only declared project dependencies; skip the runner's own pip.
-        run: pip-audit --disable-pip
+        # Audit declared runtime dependencies only. The project has none, so
+        # --no-deps + --disable-pip keeps the runner's own pip out of scope.
+        run: pip-audit -r requirements.txt --no-deps --disable-pip
