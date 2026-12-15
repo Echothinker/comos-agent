@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Build / dist
+build/
+dist/
+*.whl
+*.tar.gz
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets and local config (never commit real credentials)
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
