@@ -52,8 +52,9 @@ comos-agent run --text hello --steps 3
 
 ## Security
 
-No credentials, tokens, or secrets are required at runtime. See
-[AUDIT.md](AUDIT.md) for the security audit result of this release.
+No credentials, tokens, or secrets are required at runtime. Full credential/PII
+scan returned **0 hits**. See [AUDIT.md](AUDIT.md) for the audit report and
+[RELEASE_NOTES.md](RELEASE_NOTES.md) for the release notes and local setup guide.
 
 ## License
 
